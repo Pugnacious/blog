@@ -18,9 +18,5 @@ You as the reader though, are here for information.  Here's the snippet.  Hope i
 ### Powershell
 
 <code>
-Get-WinEvent -FilterHashtable @{
-    LogName = 'System'
-    Id      = 1074, 6005, 6006, 6008, 41
-} -MaxEvents 50 | Sort-Object TimeCreated |
-    Format-Table TimeCreated, Id, ProviderName, Message -Wrap
+Get-WinEvent -FilterHashtable @{LogName='System'; Id=1074,6005,6006,6008,41} -MaxEvents 50 | Sort-Object TimeCreated | Format-Table TimeCreated,Id,ProviderName,Message -Wrap
 </code>
